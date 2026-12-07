@@ -5,8 +5,8 @@ echo "================================"
 echo "   EMPLOYEE DETAILS VERIFICATION"
 echo "================================"
 
-read -p "Enter Student Name: " name
-read -p "Enter Student ID: " student_id
+read -p "Enter Student Name: " rami "
+read -p "Enter Student ID: " 9963123542 "
 read -p "Enter Course Name: " course
 
 echo ""
