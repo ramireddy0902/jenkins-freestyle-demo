@@ -7,7 +7,7 @@ echo "================================"
 
 read -p "Enter Student Name: " rami "
 read -p "Enter Student ID: " 9963123542 "
-read -p "Enter Course Name: " course
+read -p "Enter Course Name: " Civil
 
 echo ""
 echo "======= STUDENT DETAILS ======="
