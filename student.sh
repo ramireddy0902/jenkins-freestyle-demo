@@ -2,7 +2,7 @@
 #!/bin/bash
 
 echo "================================"
-echo "   STUDENT DETAILS VERIFICATION"
+echo "   EMPLOYEE DETAILS VERIFICATION"
 echo "================================"
 
 read -p "Enter Student Name: " name
